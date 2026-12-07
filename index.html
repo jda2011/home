@@ -176,9 +176,11 @@
     </div>
 
     <!-- 스크립트 연결 순서 중요 (config 먼저, 그 다음 app) -->
-    <script src="config.js"></script>
-    <script src="app.js"></script>
-
+   <!-- 스크립트 연결 (type="module" 필수) -->
+    <script type="module" src="config.js"></script>
+    <script type="module" src="app.js"></script>
+</body>
+</html>
     <script type="module">
   // Import the functions you need from the SDKs you need
   import { initializeApp } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js";
