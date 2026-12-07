@@ -202,6 +202,40 @@
   const app = initializeApp(firebaseConfig);
   const analytics = getAnalytics(app);
 </script>
+
+<script type="module" src="config.js"></script>
+<script type="module" src="app.js"></script>
+
+    <!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>Drawing is my life</title>
+    <!-- CSS 스타일 등 -->
+</head>
+<body>
+    <!-- 홈페이지 내용 -->
+
+    <!-- 이 위치에 그대로 붙여넣기 -->
+    <script type="module">
+      import { initializeApp } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js";
+      import { getAnalytics } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-analytics.js";
+
+      const firebaseConfig = {
+        apiKey: "AIzaSyCA7s9DUTqjda7FiQ3WrhNOnmLl2nBzNYI",
+        authDomain: "home-99076.firebaseapp.com",
+        projectId: "home-99076",
+        storageBucket: "home-99076.firebasestorage.app",
+        messagingSenderId: "42823126585",
+        appId: "1:42823126585:web:7f27d19ff5e326a9bf07e8",
+        measurementId: "G-RXKWPB1WTZ"
+      };
+
+      const app = initializeApp(firebaseConfig);
+      const analytics = getAnalytics(app);
+    </script>
+</body>
+</html>
     
 </body>
 </html>
